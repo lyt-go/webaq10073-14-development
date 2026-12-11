@@ -8,7 +8,7 @@ document.querySelector('#open').addEventListener('click', async () => {
   status.textContent = '正在读取沿线剖面';
   try {
     const { renderProfile } = await import('./profile.js');
-    renderProfile(profile, capture.recordView);
+    renderProfile(profile, capture);
     capture.recordView({ section: '沿线剖面', view: '路线列表' });
     status.textContent = '已打开沿线剖面';
   } catch {

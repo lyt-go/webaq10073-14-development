@@ -30,3 +30,8 @@ img { display: block; max-width: 100%; }
 .profile-detail { margin-top: 1rem; }
 .profile-detail:empty { display: none; }
 .measurement-row { border-top: 1px solid #cadbd3; padding: .6rem 0; }
+.demo-control { display: inline-flex; align-items: center; gap: .35rem; margin: .6rem 0; font-size: .95rem; }
+.settlement-round { border: 1px solid #cadbd3; border-radius: .5rem; padding: .75rem 1rem; margin: .75rem 0; background: #fbfdfc; }
+.settlement-round h3 { margin-bottom: .35rem; }
+.settlement-round ul { margin: .35rem 0 .6rem; }
+.settlement-round li { margin: .15rem 0; }

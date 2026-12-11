@@ -13,6 +13,10 @@
         <h1>现场路线图册</h1>
         <p>北岭步道 · 三段观察路线</p>
         <button id="open" type="button">查看沿线剖面</button>
+        <label class="demo-control">
+          <input id="slow-north" type="checkbox">
+          北坡详图模拟慢传输（发起后延迟 850 毫秒）
+        </label>
         <p id="profile-status" role="status"></p>
       </header>
       <section id="profile" aria-label="沿线剖面"></section>
@@ -20,12 +24,18 @@
         <h2 id="capture-title">访问测量</h2>
         <button id="capture-start" type="button">开始记录</button>
         <button id="capture-stop" type="button" disabled>保存本次测量</button>
+        <button id="early-export" type="button" disabled>导出访问等待结算（提前交付）</button>
         <p id="capture-status" role="status"></p>
       </section>
       <section aria-labelledby="review-title">
         <h2 id="review-title">访问复核</h2>
         <div id="measurements"></div>
         <div id="review-result" role="status"></div>
+      </section>
+      <section aria-labelledby="settlement-title">
+        <h2 id="settlement-title">访问等待结算</h2>
+        <p>提前交付只含出具时已核对的等待；全轮结算区分新增等待、早前凭据已占用的时段与未实收图片，已交付等待不重复结算。凭据下载不访问历史图片。</p>
+        <div id="settlements"></div>
       </section>
     </main>
     <script type="module" src="./desk.js"></script>
